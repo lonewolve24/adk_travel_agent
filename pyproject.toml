@@ -1,0 +1,12 @@
+[project]
+name = "bwai"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "google-adk>=1.31.1",
+    "pydantic>=2.13.3",
+    "python-dotenv>=1.2.2",
+    "serpapi>=1.0.2",
+]
